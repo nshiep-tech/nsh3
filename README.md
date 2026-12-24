@@ -10,13 +10,13 @@ Bốn xe giữ đội hình, chỉ nói chuyện bằng ESP-NOW phát quảng b�
 
 ## Chạy trên điện thoại hoặc trình duyệt
 
-[Mở trong Google Colab](https://colab.research.google.com/github/nshiep-tech/nsh3-swarm-autobots/blob/main/colab/swarm_autobots.ipynb), rồi bấm chạy từng ô. Không cần cài gì, không cần GPU.
+[Mở trong Google Colab](https://colab.research.google.com/github/nshiep-tech/nsh3/blob/main/colab/swarm_autobots.ipynb), rồi bấm chạy từng ô. Không cần cài gì, không cần GPU.
 
 ## Chạy trên máy tính
 
 ```bash
-git clone https://github.com/nshiep-tech/nsh3-swarm-autobots.git
-cd nsh3-swarm-autobots
+git clone https://github.com/nshiep-tech/nsh3.git
+cd nsh3
 pip install -r requirements.txt
 python3 chay_mo_phong.py --hong-truong-nhom 12
 ```

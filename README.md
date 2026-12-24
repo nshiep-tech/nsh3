@@ -2,13 +2,21 @@
 
 **NGUYỄN SỸ HIỆP** - Trường Đại học Công nghệ Thông tin và Truyền thông (ICTU), Đại học Thái Nguyên
 
-Kho này để chạy thử và tham khảo mô phỏng bầy xe [Swarm Autobots](https://github.com/Maaz-qureshi98/Swarm-Autobots) của Maaz Ahmad Qureshi, Sehrish Gul, Hammad Liaqat và Saleem Aslam. Thuật toán, bộ mô phỏng và phần mềm ESP32 là của họ. Phần thêm vào ở đây chỉ là cách chạy và chú thích tiếng Việt.
+Kho này để chạy thử và tham khảo mô phỏng bầy xe [Swarm Autobots](https://github.com/Maaz-qureshi98/Swarm-Autobots) của Maaz Ahmad Qureshi, Sehrish Gul, Hammad Liaqat và Saleem Aslam. Thuật toán, bộ mô phỏng và phần mềm ESP32 là của họ. Phần thêm vào ở đây là trang web mô phỏng, cách chạy và chú thích tiếng Việt.
 
 Bốn xe giữ đội hình, chỉ nói chuyện bằng ESP-NOW phát quảng bá nên tin có thể mất. Trưởng nhóm được bầu qua nhịp tim: xe trưởng nhóm im lặng thì xe khác lên thay.
 
 ![Trưởng nhóm hỏng, xe khác lên thay](hinh/hong_truong_nhom.gif)
 
-## Chạy trên điện thoại hoặc trình duyệt
+## Trang web mô phỏng
+
+`index.html` là trang web chạy ngay trên trình duyệt, dùng được cả trên điện thoại: kéo thanh mất tin, cho trưởng nhóm hỏng, đổi đội hình, thêm vật cản lạ, chạy 100 lượt để lấy số liệu.
+
+Bật trang: vào **Settings**, chọn **Pages**, ở mục Branch chọn `main` và `/ (root)`, bấm **Save**. Sau vài phút trang có ở địa chỉ https://nshiep-tech.github.io/nsh3/. Nếu đổi tên kho thì `nsh3` trong địa chỉ đổi theo tên mới.
+
+`mo_phong.js` viết lại thuật toán gốc bằng JavaScript. Lệnh `python3 kiem_tra/doi_chieu.py` so nó với bản Python: cùng bản đồ, cùng chuỗi nhiễu, 36 lượt, 36.000 bước, lệch lớn nhất 1,3 × 10⁻¹⁰.
+
+## Chạy bản Python gốc trên Google Colab
 
 [Mở trong Google Colab](https://colab.research.google.com/github/nshiep-tech/nsh3/blob/main/colab/swarm_autobots.ipynb), rồi bấm chạy từng ô. Không cần cài gì, không cần GPU.
 
@@ -47,7 +55,8 @@ Kết quả là ảnh động `ket_qua.gif`.
 
 ## Trong kho có gì
 
-- `chay_mo_phong.py`, `colab/`, `hinh/`: phần thêm vào để chạy thử.
+- `index.html`, `mo_phong.js`: trang web mô phỏng. `kiem_tra/`: bài đối chiếu với bản gốc.
+- `chay_mo_phong.py`, `colab/`, `hinh/`: phần thêm vào để chạy thử bản Python.
 - `swarm_autobots/`: mã gốc, bản [5475d55](https://github.com/Maaz-qureshi98/Swarm-Autobots/tree/5475d55563025899f3d8e421d5c9ffd1e3474ab7) ngày 15/12/2026.
   - `sim/`: bộ mô phỏng. Kênh ESP-NOW có mất tin nằm trong `sim/core.py`, hàm `comm_step`.
   - `firmware/`: phần mềm ESP32 và bài đo mất tin `espnow_loss_test`.
